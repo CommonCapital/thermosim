@@ -1,0 +1,11 @@
+key,value
+D_input,0.1
+D_fit,0.09925534207219543
+D_bootstrap_std,0.001988037040211056
+slope_fit,0.5955320524331725
+slope_expected_2dD,0.6000000000000001
+z_score,-0.37456944349765425
+relative_error,0.007446579278045817
+runtime_s,1.6931273749796674
+checks,"[{'name': 'Brownian: |D_fit - D| / bootstrap sd', 'measured': 0.37456944349765425, 'threshold': 3.0, 'comparison': '<', 'passed': True, 'note': ''}]"
+quick,False

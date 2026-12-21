@@ -1,0 +1,18 @@
+# Stage 3: Nose-Hoover NVT. Compare the kinetic-temperature distribution with the canonical one.
+experiment: nose_hoover
+name: nose_hoover
+seed: 3
+n_particles: 256
+density: 0.6
+temperature: 1.0
+start_temperature: 0.5
+dim: 3                     # 3-D (set 2 for the planar variant)
+dt: 0.002
+burn_in: 5000
+n_steps: 50000
+tau: [0.1, 0.5, 2.0]       # Q = f k_B T tau^2
+check_tau: 0.1             # acceptance checks use this coupling; others are reported
+quick:
+  burn_in: 2000
+  n_steps: 15000
+  tau: [0.1]

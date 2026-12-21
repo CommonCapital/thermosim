@@ -1,0 +1,28 @@
+# Research question: emergence of irreversibility (ideal vs Lennard-Jones gas), in 3-D.
+dim: 3
+experiment: irreversibility
+name: irreversibility
+seed: 0
+n_particles: [100, 400, 1600]
+bins: [2, 16, 64]
+density_left: 0.3          # density in the left cube at t = 0
+temperature: 1.5           # initial LJ temperature (supercritical); ideal gas gets the same total energy
+dt: 0.004
+n_seeds: 5
+crossings: 2.0             # t_end = crossings * L_x / v_rms
+record_dt: 0.2
+observation_strides: [1, 2, 5, 10, 25, 50]
+reversal:
+  n_particles: 400
+  seed: 99
+  t_rev_fractions: [0.05, 0.1, 0.25, 0.5, 1.0]
+  perturbations: [0.0, 1.0e-10, 1.0e-6]
+quick:
+  n_particles: [64, 144]
+  n_seeds: 2
+  crossings: 0.6
+  observation_strides: [1, 2, 5]
+  reversal:
+    n_particles: 64
+    t_rev_fractions: [0.05, 0.2]
+    perturbations: [0.0, 1.0e-6]

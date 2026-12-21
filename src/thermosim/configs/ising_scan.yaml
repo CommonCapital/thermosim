@@ -1,0 +1,14 @@
+# Stage 4: 2-D Ising model (exact Onsager benchmark), Metropolis, periodic, J = k_B = 1, h = 0.
+dim: 2
+experiment: ising_scan
+name: ising_scan
+seed: 0
+sizes: [16, 32, 64]
+grid: [1.5, 3.5, 0.1, 0.02, 0.2]   # t_min, t_max, coarse step, fine step, window around T_c
+burn_in: 5000
+n_sweeps: 20000
+quick:
+  sizes: [8, 16]
+  grid: [1.5, 3.5, 0.25, 0.1, 0.2]
+  burn_in: 300
+  n_sweeps: 1500

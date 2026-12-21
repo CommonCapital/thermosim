@@ -1,0 +1,17 @@
+# Stage 1: ideal-gas free expansion (volume ratio 2) and coarse-grained entropy.
+experiment: free_expansion
+name: free_gas
+seed: 0
+n_particles: [100, 500, 2000]
+n_seeds: 20
+box: [20.0, 10.0, 10.0]    # 3-D box, reduced length units; particles start in x < 10 (use two values for 2-D)
+temperature: 1.0           # k_B T / m = 1
+dt: 0.01
+t_end: 200.0
+t_equilibrium: 40.0        # samples and pressure are taken after this time
+sample_every: 10.0         # spacing of equilibrium occupancy samples
+bins: [2, 16, 64]
+quick:
+  n_particles: [100, 500]
+  n_seeds: 4
+  t_end: 80.0

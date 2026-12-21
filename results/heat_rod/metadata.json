@@ -1,0 +1,46 @@
+{
+  "config": {
+    "experiment": "heat_rod",
+    "name": "heat_rod",
+    "length": 1.0,
+    "alpha": 0.01,
+    "base_temperature": 300.0,
+    "amplitude": 10.0,
+    "t_end": 1.0,
+    "nodes": 101,
+    "r": 0.4,
+    "convergence_nodes": [
+      11,
+      21,
+      41,
+      81,
+      161
+    ],
+    "stability_r": [
+      0.3,
+      0.45,
+      0.5,
+      0.52,
+      0.6
+    ],
+    "insulated_t_end": 20.0,
+    "block_nodes": 41,
+    "block_t_end": 2.0,
+    "block_convergence_nodes": [
+      11,
+      21,
+      41
+    ]
+  },
+  "environment": {
+    "thermosim": "1.0.0",
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "timestamp_utc": "2026-12-21T14:31:45+00:00"
+  }
+}

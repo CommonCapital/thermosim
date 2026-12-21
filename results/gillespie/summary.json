@@ -1,0 +1,19 @@
+{
+  "lambda": 10.0,
+  "mean": 10.040616932401385,
+  "variance": 9.914868492923498,
+  "total_variation_vs_poisson": 0.010220556222725974,
+  "n_events": 100547,
+  "runtime_s": 0.9339422089979053,
+  "checks": [
+    {
+      "name": "Gillespie birth-death: total-variation distance to Poisson",
+      "measured": 0.010220556222725974,
+      "threshold": 0.03,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "quick": false
+}

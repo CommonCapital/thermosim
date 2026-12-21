@@ -1,0 +1,20 @@
+# Stage 3: heat equation benchmark (SI units).
+experiment: heat_rod
+name: heat_rod
+length: 1.0                # m
+alpha: 0.01                # m^2/s
+base_temperature: 300.0    # K, both ends held here
+amplitude: 10.0            # K, T(x,0) = 300 + 10 sin(pi x / L)
+t_end: 1.0                 # s
+nodes: 101
+r: 0.4                     # alpha dt / dx^2
+convergence_nodes: [11, 21, 41, 81, 161]
+stability_r: [0.3, 0.45, 0.5, 0.52, 0.6]
+insulated_t_end: 20.0
+block_nodes: 41             # 3-D block, 41^3 nodes
+block_t_end: 2.0
+block_convergence_nodes: [11, 21, 41]
+quick:
+  convergence_nodes: [11, 21, 41]
+  block_nodes: 21
+  block_convergence_nodes: [9, 17]

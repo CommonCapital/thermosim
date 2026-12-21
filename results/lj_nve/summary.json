@@ -1,0 +1,87 @@
+{
+  "n": 256,
+  "density": 0.6,
+  "temperature": 1.0,
+  "dim": 3,
+  "n_steps": 10000,
+  "per_dt": {
+    "0.001": {
+      "max_rel_energy_deviation": 1.6977819182650892e-05,
+      "rel_energy_drift_per_time": -5.521344430074162e-08,
+      "energy_scale": 477.3784592739443,
+      "E0": -477.3784592739443,
+      "mean_temperature": 0.8811061456517283,
+      "mean_temperature_err": 0.004383613560069013,
+      "virial_pressure": 0.09410999134990414,
+      "virial_pressure_err": 0.028920515235020816,
+      "wall_time_s": 1.7741430830210447,
+      "steps_per_s": 5636.523962301738,
+      "neighbour_rebuilds": 232
+    },
+    "0.002": {
+      "max_rel_energy_deviation": 7.315290884175139e-05,
+      "rel_energy_drift_per_time": -4.102993867288866e-08,
+      "energy_scale": 477.3784592739443,
+      "E0": -477.3784592739443,
+      "mean_temperature": 0.8865725308759911,
+      "mean_temperature_err": 0.0033114357283239417,
+      "virial_pressure": 0.09988799532451066,
+      "virial_pressure_err": 0.032361479364285614,
+      "wall_time_s": 1.9457914170343429,
+      "steps_per_s": 5139.297004013612,
+      "neighbour_rebuilds": 465
+    },
+    "0.004": {
+      "max_rel_energy_deviation": 0.00027537521178052233,
+      "rel_energy_drift_per_time": -8.43432343716943e-08,
+      "energy_scale": 477.3784592739443,
+      "E0": -477.3784592739443,
+      "mean_temperature": 0.8892040392957414,
+      "mean_temperature_err": 0.003266167612986264,
+      "virial_pressure": 0.11966133541088453,
+      "virial_pressure_err": 0.013877373315210642,
+      "wall_time_s": 2.2671903330483474,
+      "steps_per_s": 4410.745694453679,
+      "neighbour_rebuilds": 903
+    }
+  },
+  "force_check": {
+    "max_rel_force_error": 0.0,
+    "energy_diff": 0.0,
+    "virial_diff": 0.0
+  },
+  "energy_error_order_in_dt": 2.0098378195607416,
+  "steps_per_second_by_method": {
+    "direct": 3108.4457053742385,
+    "cells": 817.6670456672949,
+    "verlet": 5190.406278719019
+  },
+  "runtime_s": 9.869031874986831,
+  "checks": [
+    {
+      "name": "NVE LJ: max relative energy deviation over 10000 steps (dt=0.002)",
+      "measured": 7.315290884175139e-05,
+      "threshold": 0.001,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "NVE LJ: neighbour-list vs direct force, max relative error",
+      "measured": 0.0,
+      "threshold": 1e-10,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "NVE LJ: energy error order in dt (expect ~2)",
+      "measured": 0.00983781956074159,
+      "threshold": 0.5,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "quick": false
+}

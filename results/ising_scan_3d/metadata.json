@@ -1,0 +1,33 @@
+{
+  "config": {
+    "experiment": "ising_scan",
+    "name": "ising_scan_3d",
+    "dim": 3,
+    "seed": 0,
+    "sizes": [
+      8,
+      12,
+      16
+    ],
+    "grid": [
+      3.5,
+      5.5,
+      0.1,
+      0.02,
+      0.15
+    ],
+    "burn_in": 5000,
+    "n_sweeps": 20000
+  },
+  "environment": {
+    "thermosim": "1.0.0",
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "timestamp_utc": "2026-12-21T14:33:16+00:00"
+  }
+}

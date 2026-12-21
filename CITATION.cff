@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "thermosim: a 3-D simulation engine from microscopic dynamics to thermodynamic observables"
+authors:
+  - name: "CommonCapital"
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/CommonCapital/Thermodynamics-Simulator"
+keywords:
+  - thermodynamics
+  - molecular dynamics
+  - entropy
+  - Ising model
+  - Monte Carlo
+  - heat equation

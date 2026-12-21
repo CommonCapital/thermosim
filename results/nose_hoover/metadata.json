@@ -1,0 +1,32 @@
+{
+  "config": {
+    "experiment": "nose_hoover",
+    "name": "nose_hoover",
+    "seed": 3,
+    "n_particles": 256,
+    "density": 0.6,
+    "temperature": 1.0,
+    "start_temperature": 0.5,
+    "dim": 3,
+    "dt": 0.002,
+    "burn_in": 5000,
+    "n_steps": 50000,
+    "tau": [
+      0.1,
+      0.5,
+      2.0
+    ],
+    "check_tau": 0.1
+  },
+  "environment": {
+    "thermosim": "1.0.0",
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "timestamp_utc": "2026-12-21T14:23:44+00:00"
+  }
+}

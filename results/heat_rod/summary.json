@@ -1,0 +1,123 @@
+{
+  "rel_L2_error_of_deviation": 1.1366519681015073e-05,
+  "rel_L2_error_of_temperature": 2.3700632271383334e-07,
+  "amplitude_numeric": 9.060077575168634,
+  "amplitude_exact": 9.060180557889229,
+  "dx": 0.01,
+  "r": 0.4,
+  "spatial_order": 1.907562428950982,
+  "convergence": [
+    [
+      0.1,
+      0.0008231722108938913
+    ],
+    [
+      0.05,
+      0.00028544537765793406
+    ],
+    [
+      0.025,
+      7.1110592724826e-05
+    ],
+    [
+      0.0125,
+      1.776205592261546e-05
+    ],
+    [
+      0.00625,
+      4.439540713110947e-06
+    ]
+  ],
+  "stability_scan_max_error": [
+    [
+      0.3,
+      0.000966189424843833
+    ],
+    [
+      0.45,
+      0.0020554628428044452
+    ],
+    [
+      0.5,
+      0.0024220548352786864
+    ],
+    [
+      0.52,
+      3902345361.134768
+    ],
+    [
+      0.6,
+      3.05495987579042e+54
+    ]
+  ],
+  "insulated_heat_relative_drift": 3.7426540451800057e-16,
+  "block3d_mode_rel_L2_error": 0.0005487665716936951,
+  "block3d_spatial_order": 1.929064924932989,
+  "block3d_convergence": [
+    [
+      0.1,
+      0.003093409977510981
+    ],
+    [
+      0.05,
+      0.0008560917190463065
+    ],
+    [
+      0.025,
+      0.0002133166083704992
+    ]
+  ],
+  "block3d_nodes": 41,
+  "runtime_s": 0.5912485420121811,
+  "checks": [
+    {
+      "name": "heat rod: relative L2 error of T - 300 K at t = 1 s",
+      "measured": 1.1366519681015073e-05,
+      "threshold": 0.01,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "heat rod: spatial order of accuracy (expect 2)",
+      "measured": 0.09243757104901795,
+      "threshold": 0.3,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "heat rod, insulated: relative change of total heat",
+      "measured": 3.7426540451800057e-16,
+      "threshold": 1e-10,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "heat block 3-D: product-mode (1,2,1) relative L2 error at t = 1 s",
+      "measured": 0.0005487665716936951,
+      "threshold": 0.01,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "heat block 3-D: spatial order of accuracy (expect 2)",
+      "measured": 0.07093507506701102,
+      "threshold": 0.3,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "heat rod: r = 0.6 run diverges (error > 1 K)",
+      "measured": 3.05495987579042e+54,
+      "threshold": 1.0,
+      "comparison": ">",
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "quick": false
+}

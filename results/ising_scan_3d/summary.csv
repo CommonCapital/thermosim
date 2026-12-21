@@ -1,0 +1,31 @@
+key,value
+dim,3
+sizes,"[8, 12, 16]"
+n_temperatures,37
+n_sweeps,20000
+burn_in,5000
+peaks.8.T_peak_C,4.3
+peaks.8.T_peak_chi,4.5215
+peaks.8.C_max,1.8307962496577468
+peaks.8.chi_max,3.6795334666273294
+peaks.12.T_peak_C,4.4215
+peaks.12.T_peak_chi,4.4615
+peaks.12.C_max,2.234109894536377
+peaks.12.chi_max,8.864610167802676
+peaks.16.T_peak_C,4.4415
+peaks.16.T_peak_chi,4.5015
+peaks.16.C_max,2.510856691500871
+peaks.16.chi_max,15.604988407475302
+binder_crossings.8-12,4.513475451119974
+binder_crossings.12-16,4.514277963590885
+chi_peak_extrapolated_Tc,4.464966088193325
+reference_Tc,4.511523
+reference_Tc_source,"Ferrenberg, Xu & Landau 2018 (Monte Carlo)"
+wall_time_s.8,34.89689279196318
+wall_time_s.12,119.60807249997742
+wall_time_s.16,217.07313820900163
+binder_at_Tc_largest_L,0.47687400493715215
+binder_universal_reference,0.4655
+runtime_s,371.8278683749959
+checks,"[{'name': 'Ising 3-D: |Binder crossing (largest pair) - T_c| / T_c', 'measured': 0.0006106504590321915, 'threshold': 0.01, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'Ising 3-D: |chi-peak L^(-1/nu) extrapolation - T_c| / T_c', 'measured': 0.010319555459802676, 'threshold': 0.02, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'Ising 3-D L=16: |U4(T_c) - 0.4655|', 'measured': 0.011374004937152127, 'threshold': 0.03, 'comparison': '<', 'passed': True, 'note': ''}]"
+quick,False

@@ -1,0 +1,10 @@
+# Optional: Gillespie SSA for a birth-death process; stationary law is Poisson(k_birth / k_death).
+experiment: gillespie
+name: gillespie
+seed: 0
+k_birth: 10.0
+k_death: 1.0
+t_end: 5000.0
+burn_in: 20.0
+quick:
+  t_end: 1500.0

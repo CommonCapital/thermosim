@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thermosim"
+version = "1.0.0"
+description = "Reproducible simulation engine connecting microscopic dynamics to thermodynamic observables: ideal gas, Lennard-Jones MD, heat equation, Nose-Hoover, Ising, Brownian motion."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "CommonCapital" }]
+requires-python = ">=3.10"
+keywords = ["thermodynamics", "molecular dynamics", "entropy", "Ising model", "Monte Carlo", "heat equation", "statistical mechanics"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Intended Audience :: Science/Research",
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "matplotlib>=3.8",
+  "numba>=0.59",
+  "h5py>=3.9",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.35", "plotly>=5.20", "pandas>=2.0"]
+dev = ["pytest>=8", "pytest-playwright>=0.5", "ruff>=0.5", "streamlit>=1.35", "plotly>=5.20", "pandas>=2.0"]
+
+[project.scripts]
+thermosim = "thermosim.cli:main"
+
+[project.urls]
+Repository = "https://github.com/CommonCapital/Thermodynamics-Simulator"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+thermosim = ["configs/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+  "slow: long-running benchmark tests",
+  "e2e: browser tests of the Streamlit app (need playwright browsers)",
+]
+addopts = "-m 'not e2e'"
+
+[tool.ruff]
+line-length = 200
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E741"]

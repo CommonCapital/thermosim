@@ -1,0 +1,16 @@
+# Stage 4 in 3-D: simple-cubic Ising model, Metropolis, periodic, J = k_B = 1, h = 0.
+# No exact solution: compared with T_c = 4.511523 (Ferrenberg, Xu & Landau 2018)
+# and the universal Binder cumulant U4* = 0.4655.
+experiment: ising_scan
+name: ising_scan_3d
+dim: 3
+seed: 0
+sizes: [8, 12, 16]
+grid: [3.5, 5.5, 0.1, 0.02, 0.15]   # t_min, t_max, coarse step, fine step, window around T_c
+burn_in: 5000
+n_sweeps: 20000
+quick:
+  sizes: [4, 6]
+  grid: [3.5, 5.5, 0.25, 0.1, 0.2]
+  burn_in: 300
+  n_sweeps: 1500

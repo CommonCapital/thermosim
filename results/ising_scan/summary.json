@@ -1,0 +1,81 @@
+{
+  "dim": 2,
+  "sizes": [
+    16,
+    32,
+    64
+  ],
+  "n_temperatures": 42,
+  "n_sweeps": 20000,
+  "burn_in": 5000,
+  "peaks": {
+    "16": {
+      "T_peak_C": 2.3292,
+      "T_peak_chi": 2.3892,
+      "C_max": 1.6310838962536622,
+      "chi_max": 6.435262259268271
+    },
+    "32": {
+      "T_peak_C": 2.2492,
+      "T_peak_chi": 2.3092,
+      "C_max": 2.0858103906688488,
+      "chi_max": 24.427100949733674
+    },
+    "64": {
+      "T_peak_C": 2.2692,
+      "T_peak_chi": 2.3,
+      "C_max": 2.3369040990325898,
+      "chi_max": 80.97611478239534
+    }
+  },
+  "binder_crossings": {
+    "16-32": 2.242344179317004,
+    "32-64": 2.2565801273857944
+  },
+  "chi_peak_extrapolated_Tc": 2.26,
+  "reference_Tc": 2.269185314213022,
+  "reference_Tc_source": "Onsager (exact)",
+  "wall_time_s": {
+    "16": 9.042789792001713,
+    "32": 36.48399687500205,
+    "64": 151.2206760830013
+  },
+  "max_energy_deviation_over_stderr_away_from_Tc": 2.2286189614403016,
+  "max_abs_m_deviation_T_le_2": 0.0001926696448172338,
+  "runtime_s": 197.03862649999792,
+  "checks": [
+    {
+      "name": "Ising 2-D: |Binder crossing (largest pair) - T_c| / T_c",
+      "measured": 0.005554939364482592,
+      "threshold": 0.01,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "Ising 2-D: |chi-peak L^(-1/nu) extrapolation - T_c| / T_c",
+      "measured": 0.004047846667916466,
+      "threshold": 0.02,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "Ising L=64: |e - e_Onsager| / stderr, max over |T - T_c| > 0.3",
+      "measured": 2.2286189614403016,
+      "threshold": 5.0,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "Ising L=64: max | <|m|> - m_Onsager | for T <= 2",
+      "measured": 0.0001926696448172338,
+      "threshold": 0.01,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "quick": false
+}

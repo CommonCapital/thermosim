@@ -1,0 +1,59 @@
+{
+  "config": {
+    "dim": 3,
+    "experiment": "irreversibility",
+    "name": "irreversibility",
+    "seed": 0,
+    "n_particles": [
+      100,
+      400,
+      1600
+    ],
+    "bins": [
+      2,
+      16,
+      64
+    ],
+    "density_left": 0.3,
+    "temperature": 1.5,
+    "dt": 0.004,
+    "n_seeds": 5,
+    "crossings": 2.0,
+    "record_dt": 0.2,
+    "observation_strides": [
+      1,
+      2,
+      5,
+      10,
+      25,
+      50
+    ],
+    "reversal": {
+      "n_particles": 400,
+      "seed": 99,
+      "t_rev_fractions": [
+        0.05,
+        0.1,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "perturbations": [
+        0.0,
+        1e-10,
+        1e-06
+      ]
+    }
+  },
+  "environment": {
+    "thermosim": "1.0.0",
+    "python": "3.12.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "processor": "arm",
+    "timestamp_utc": "2026-12-21T14:37:53+00:00"
+  }
+}

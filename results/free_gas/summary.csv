@@ -1,0 +1,72 @@
+key,value
+per_N.100.occupancy_mean,49.694117647058825
+per_N.100.occupancy_mean_ci,"[49.084640118681584, 50.303595175436065]"
+per_N.100.occupancy_mean_expected,50.0
+per_N.100.occupancy_var,22.443033142460525
+per_N.100.occupancy_var_ci95,"[19.413521279253423, 26.245494760026588]"
+per_N.100.occupancy_var_expected,25.0
+per_N.100.n_samples,340
+per_N.100.pressure_wall,0.04873816622753756
+per_N.100.pressure_wall_sem,0.0007931334113082237
+per_N.100.pressure_ideal_NkT_over_A,0.048989924148218865
+per_N.100.delta_S_thermo_over_kB,69.31471805599453
+per_N.100.delta_ln_omega_two_chamber,66.78384165201743
+per_N.100.N_times_delta_H2,68.83089730701528
+per_N.100.H_equilibrium.2,0.6883089730701527
+per_N.100.H_equilibrium.16,2.6960088495406094
+per_N.100.H_equilibrium.64,3.794870440712314
+per_N.100.H_expected_finite_N.2,0.688086723802046
+per_N.100.H_expected_finite_N.16,2.695197785061642
+per_N.100.H_expected_finite_N.64,3.79425770203116
+per_N.100.H_ln_M.2,0.6931471805599453
+per_N.100.H_ln_M.16,2.772588722239781
+per_N.100.H_ln_M.64,4.1588830833596715
+per_N.500.occupancy_mean,250.91470588235293
+per_N.500.occupancy_mean_ci,"[249.17860833827038, 252.6508034264355]"
+per_N.500.occupancy_mean_expected,250.0
+per_N.500.occupancy_var,135.51777719937536
+per_N.500.occupancy_var_ci95,"[117.22467434224728, 158.47818290869023]"
+per_N.500.occupancy_var_expected,125.0
+per_N.500.n_samples,340
+per_N.500.pressure_wall,0.25249778192018374
+per_N.500.pressure_wall_sem,0.0017350029323751788
+per_N.500.pressure_ideal_NkT_over_A,0.2526520907994963
+per_N.500.delta_S_thermo_over_kB,346.5735902799726
+per_N.500.delta_ln_omega_two_chamber,343.23999487845003
+per_N.500.N_times_delta_H2,346.0660101930212
+per_N.500.H_equilibrium.2,0.6921320203860424
+per_N.500.H_equilibrium.16,2.757655936362704
+per_N.500.H_equilibrium.64,4.093940808129412
+per_N.500.H_expected_finite_N.2,0.6921808167871698
+per_N.500.H_expected_finite_N.16,2.757352763798536
+per_N.500.H_expected_finite_N.64,4.094250305110508
+per_N.500.H_ln_M.2,0.6931471805599453
+per_N.500.H_ln_M.16,2.772588722239781
+per_N.500.H_ln_M.64,4.1588830833596715
+per_N.2000.occupancy_mean,998.9147058823529
+per_N.2000.occupancy_mean_ci,"[996.37655939235, 1001.4528523723558]"
+per_N.2000.occupancy_mean_expected,1000.0
+per_N.2000.occupancy_var,508.5738243970154
+per_N.2000.occupancy_var_ci95,"[439.92310216409146, 594.7400941116811]"
+per_N.2000.occupancy_var_expected,500.0
+per_N.2000.n_samples,340
+per_N.2000.pressure_wall,1.0096509942914682
+per_N.2000.pressure_wall_sem,0.0037334286864244524
+per_N.2000.pressure_ideal_NkT_over_A,1.0087956938017135
+per_N.2000.delta_S_thermo_over_kB,1386.2943611198905
+per_N.2000.delta_ln_omega_two_chamber,1382.26799353748
+per_N.2000.N_times_delta_H2,1385.7952466985025
+per_N.2000.H_equilibrium.2,0.6928976233492513
+per_N.2000.H_equilibrium.16,2.768823923171483
+per_N.2000.H_equilibrium.64,4.142965633235802
+per_N.2000.H_expected_finite_N.2,0.6928945982429444
+per_N.2000.H_expected_finite_N.16,2.7688542497629482
+per_N.2000.H_expected_finite_N.64,4.143083429681862
+per_N.2000.H_ln_M.2,0.6931471805599453
+per_N.2000.H_ln_M.16,2.772588722239781
+per_N.2000.H_ln_M.64,4.1588830833596715
+n_seeds,20
+box,"[20.0, 10.0, 10.0]"
+runtime_s,159.1221027499996
+checks,"[{'name': 'free expansion N=100: |mean occupancy - N/2| / (N/2)', 'measured': 0.006117647058823508, 'threshold': 0.021693045782865614, 'comparison': '<', 'passed': True, 'note': 'threshold = 4 standard errors'}, {'name': 'free expansion N=100: variance / (N/4) inside 99.9% chi-square band', 'measured': 0.102278674301579, 'threshold': 0.2722120161200827, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'free expansion N=100: wall pressure vs N k T / A', 'measured': 0.005138973473802766, 'threshold': 0.05, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'free expansion N=500: |mean occupancy - N/2| / (N/2)', 'measured': 0.003658823529411734, 'threshold': 0.00970142500245332, 'comparison': '<', 'passed': True, 'note': 'threshold = 4 standard errors'}, {'name': 'free expansion N=500: variance / (N/4) inside 99.9% chi-square band', 'measured': 0.08414221759500284, 'threshold': 0.2722120161200827, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'free expansion N=500: wall pressure vs N k T / A', 'measured': 0.0006107563916224468, 'threshold': 0.05, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'free expansion N=2000: |mean occupancy - N/2| / (N/2)', 'measured': 0.0010852941176470949, 'threshold': 0.00485071250172666, 'comparison': '<', 'passed': True, 'note': 'threshold = 4 standard errors'}, {'name': 'free expansion N=2000: variance / (N/4) inside 99.9% chi-square band', 'measured': 0.017147648794030745, 'threshold': 0.2722120161200827, 'comparison': '<', 'passed': True, 'note': ''}, {'name': 'free expansion N=2000: wall pressure vs N k T / A', 'measured': 0.000847843121268177, 'threshold': 0.05, 'comparison': '<', 'passed': True, 'note': ''}]"
+quick,False

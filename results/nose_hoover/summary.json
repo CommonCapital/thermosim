@@ -1,0 +1,78 @@
+{
+  "n": 256,
+  "dof": 765,
+  "target_T": 1.0,
+  "per_tau": {
+    "0.1": {
+      "Q": 7.650000000000001,
+      "mean_T": 0.9998746840285279,
+      "mean_T_err": 0.0010240708872796315,
+      "std_T": 0.051690024002546804,
+      "std_T_canonical": 0.05113099925649136,
+      "ks_distance_vs_canonical": 0.010088873365933226,
+      "tau_int_T": 3.9250624620653243,
+      "max_rel_extended_energy_deviation": 0.0001081439780187158
+    },
+    "0.5": {
+      "Q": 191.25,
+      "mean_T": 0.9989735100192074,
+      "mean_T_err": 0.004493334705931925,
+      "std_T": 0.09556032237974356,
+      "std_T_canonical": 0.05113099925649136,
+      "ks_distance_vs_canonical": 0.12433823821721887,
+      "tau_int_T": 22.109673429193826,
+      "max_rel_extended_energy_deviation": 5.2654791585197335e-05
+    },
+    "2": {
+      "Q": 3060.0,
+      "mean_T": 0.997661698471781,
+      "mean_T_err": 0.021260292510628765,
+      "std_T": 0.2191912857121034,
+      "std_T_canonical": 0.05113099925649136,
+      "ks_distance_vs_canonical": 0.391001051740536,
+      "tau_int_T": 94.07882892633059,
+      "max_rel_extended_energy_deviation": 8.53505755081578e-05
+    },
+    "nve": {
+      "mean_T": 0.8853058407953951,
+      "std_T": 0.024871485832410428
+    }
+  },
+  "check_tau": 0.1,
+  "runtime_s": 33.598871875030454,
+  "checks": [
+    {
+      "name": "Nose-Hoover tau=0.1: |<T> - T0| / T0",
+      "measured": 0.0001253159714721397,
+      "threshold": 0.02,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "Nose-Hoover tau=0.1: |std(T) / canonical std - 1|",
+      "measured": 0.010933186407157347,
+      "threshold": 0.15,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "Nose-Hoover tau=0.1: KS distance to canonical Gamma law",
+      "measured": 0.010088873365933226,
+      "threshold": 0.05,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    },
+    {
+      "name": "Nose-Hoover tau=0.1: extended-energy relative deviation",
+      "measured": 0.0001081439780187158,
+      "threshold": 0.001,
+      "comparison": "<",
+      "passed": true,
+      "note": ""
+    }
+  ],
+  "quick": false
+}
